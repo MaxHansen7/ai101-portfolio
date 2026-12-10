@@ -1,252 +1,465 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Max Hansen | AI & Sports Management Portfolio</title>
 
-  <title>Max Hansen | Sports Management Portfolio</title>
+<style>
+* { box-sizing: border-box; }
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+html { scroll-behavior: smooth; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  background: #f5f5f5;
+  color: #111;
+}
 
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-      background: #ffffff;
-      color: #111111;
-      width: 100%;
-      overflow-x: hidden;
-    }
+header {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
 
-    header {
-      background: #111111;
-      color: #ffffff;
-      text-align: center;
-      padding: 35px 15px;
-      width: 100%;
-    }
+header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
 
-    header h1 {
-      margin: 0;
-      font-size: 2rem;
-    }
+nav {
+  background: #e5e5e5;
+  text-align: center;
+  padding: 15px;
+}
 
-    header p {
-      margin: 8px 0 0;
-      font-size: 1rem;
-    }
+nav a {
+  display: inline-block;
+  color: #111;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 6px 12px;
+}
 
-    nav {
-      background: #eeeeee;
-      text-align: center;
-      padding: 12px 10px;
-      width: 100%;
-    }
+nav a:hover { text-decoration: underline; }
 
-    nav a {
-      display: inline-block;
-      color: #111111;
-      font-weight: bold;
-      text-decoration: none;
-      margin: 5px 8px;
-      padding: 4px;
-    }
+a:focus-visible, video:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 4px;
+}
 
-    nav a:hover {
-      text-decoration: underline;
-    }
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 20px;
+}
 
-    a:focus {
-      outline: 3px solid #005fcc;
-      outline-offset: 3px;
-    }
+section {
+  padding: 25px 0;
+  border-bottom: 1px solid #ccc;
+}
 
-    main {
-      width: 100%;
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 0 18px;
-    }
+h2 { font-size: 1.8rem; }
 
-    section {
-      padding: 30px 0;
-      border-bottom: 1px solid #cccccc;
-    }
+h3 { font-size: 1.5rem; }
 
-    h2 {
-      font-size: 1.6rem;
-      margin-top: 0;
-      margin-bottom: 15px;
-    }
+.project {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
 
-    h3 {
-      font-size: 1.25rem;
-      margin-top: 0;
-    }
+.featured {
+  border-top: 5px solid #205c3b;
+}
 
-    p {
-      font-size: 1rem;
-      margin-bottom: 18px;
-    }
+.tag {
+  color: #205c3b;
+  font-weight: bold;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
 
-    .skills {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+img, video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 18px 0;
+}
 
-    .skill {
-      padding: 8px 0;
-    }
+.button {
+  display: inline-block;
+  background: #205c3b;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px 0;
+}
 
-    .project {
-      border: 2px solid #222222;
-      padding: 18px;
-      width: 100%;
-    }
+.button:hover { background: #143e27; }
 
-    .status {
-      font-weight: bold;
-    }
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
 
-    footer {
-      background: #111111;
-      color: #ffffff;
-      text-align: center;
-      padding: 20px 15px;
-      width: 100%;
-    }
+.skill {
+  background: #e4e4e4;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
 
-    footer p {
-      margin: 0;
-    }
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
 
-    @media (max-width: 480px) {
-      header {
-        padding: 30px 12px;
-      }
-
-      header h1 {
-        font-size: 1.8rem;
-      }
-
-      nav {
-        padding: 10px 5px;
-      }
-
-      nav a {
-        margin: 4px 6px;
-        font-size: 0.95rem;
-      }
-
-      main {
-        padding: 0 15px;
-      }
-
-      section {
-        padding: 25px 0;
-      }
-
-      h2 {
-        font-size: 1.45rem;
-      }
-
-      p {
-        font-size: 1rem;
-      }
-
-      .project {
-        padding: 15px;
-      }
-    }
-  </style>
+@media (max-width: 600px) {
+  header h1 { font-size: 2rem; }
+  main { padding: 12px; }
+  .project { padding: 16px; }
+  nav a { margin: 5px 7px; }
+  h2 { font-size: 1.5rem; }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Max Hansen</h1>
-    <p>Sports Management Student</p>
-  </header>
+<header>
+  <h1>Max Hansen</h1>
+  <p>Sports Management Student | Collegiate Athlete</p>
+  <p>AI 101 Final Portfolio</p>
+  <p>Combining sports, technology, creativity and problem-solving.</p>
+</header>
 
-  <nav aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#project">Project</a>
-  </nav>
+<nav aria-label="Main navigation">
+  <a href="#projects">Projects</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#resume">Resume</a>
+  <a href="#reflection">Reflection</a>
+</nav>
 
-  <main>
+<main>
 
-    <section id="about">
-      <h2>About</h2>
+<section id="projects">
 
-      <p>
-        I am a sophomore at Alvernia University majoring in Sports Management.
-        I am looking to build a successful career in the sports industry,
-        gain experience, and develop professional skills.
-      </p>
+<h2>AI 101 Projects</h2>
 
-      <p>
-        I have worked at Hartefeld National Golf Course for four years,
-        where I interact with golfers and help clean golf carts. Through
-        conversations with golfers, I have built professional connections
-        and learned from people who have shared business knowledge and advice.
-      </p>
+<article class="project featured">
 
-      <p>
-        I also compete in collegiate baseball. Baseball has helped me develop
-        leadership, communication, teamwork, discipline, responsibility, and
-        coachability. I served as captain of my high school baseball team
-        during my senior year, received recognition in my conference, and
-        competed in the state championship once.
-      </p>
-    </section>
+<p class="tag">Featured Project | Final Game</p>
 
-    <section id="skills">
-      <h2>Skills</h2>
+<h3>Diamond Timing</h3>
 
-      <div class="skills">
-        <div class="skill">Communication</div>
-        <div class="skill">Leadership</div>
-        <div class="skill">Networking</div>
-        <div class="skill">Critical Thinking</div>
-        <div class="skill">Time Management</div>
-        <div class="skill">Teamwork</div>
-        <div class="skill">Hard Work</div>
-        <div class="skill">Responsibility</div>
-        <div class="skill">Discipline</div>
-        <div class="skill">Coachability</div>
-      </div>
-    </section>
+<p>A baseball browser game that challenges players to time their swings, earn points and avoid striking out.</p>
 
-    <section id="project">
-      <h2>Project</h2>
+<a class="button"
+href="https://maxhansen7.github.io/diamond-timing/">
+Play It
+</a>
 
-      <div class="project">
-        <h3>Sports Management Portfolio</h3>
+<img src="v1_screenshot.png"
+alt="Diamond Timing baseball game screenshot">
 
-        <p>
-          A portfolio focused on my education, work experience, athletics,
-          and skills related to building a career in Sports Management.
-        </p>
+<h4>Gameplay Demonstration</h4>
 
-        <p class="status">Status: In Progress</p>
-      </div>
-    </section>
+<video controls playsinline preload="metadata">
+  <source src="diamond-timing-demo.mp4" type="video/mp4">
+  Your browser does not support video playback.
+</video>
 
-  </main>
+<h4>Case Study</h4>
 
-  <footer>
-    <p>Max Hansen</p>
-  </footer>
+<p>
+Diamond Timing is a browser-based baseball game designed for
+people who enjoy sports and simple reaction-based games.
+As a college baseball player, I wanted to create something
+that connected my interest in baseball with the technology
+we learned about in AI 101. The goal is to swing when the
+baseball reaches the highlighted gold zone near home plate.
+Players can use the spacebar or the swing button, and the
+game tracks their score, strikes and level.
+</p>
+
+<p>
+The development process involved turning a game idea into
+a playable website. A game design document helps organize
+the rules, controls, visual style and goals before coding.
+Breaking the project into smaller tasks also makes it easier
+for a coding agent to understand what the game needs.
+An initial playable version provides a starting point for
+testing and identifying improvements.
+</p>
+
+<p>
+The finished game uses a green baseball field, a gold
+timing zone and a scoreboard that displays important
+information. The controls are simple so players can
+understand the objective without needing complicated
+instructions. Playtesting is important because a game
+needs to respond correctly to player input, not just
+look good on the screen.
+</p>
+
+<h4>AI Use</h4>
+
+<p>
+AI helped me develop the game concept and generate code.
+My role was to choose the baseball theme, communicate
+the intended gameplay and evaluate the finished product.
+This project demonstrates how AI can help someone turn
+an idea into an interactive experience without having
+advanced programming experience. However, generated code
+still needs human testing and review.
+</p>
+
+<h4>What I Would Do Next</h4>
+
+<p>
+In the future, I would add a high-score system, different
+pitch types, sound effects and more difficulty options.
+I would also collect feedback from additional players
+to make the game more enjoyable.
+</p>
+
+<!-- Add specific GDD, agent task and playtest evidence here. -->
+
+</article>
+
+<article class="project">
+
+<p class="tag">Midterm MVP & Website Redesign</p>
+
+<h3>Baseball Practice Planner</h3>
+
+<img src="baseball-planner.png"
+alt="Baseball Practice Planner dashboard showing total, completed and remaining practices">
+
+<a class="button"
+href="https://maxhansen7.github.io/baseball-practice-planner/">
+Open Practice Planner
+</a>
+
+<h4>Case Study</h4>
+
+<p>
+I created the Baseball Practice Planner to help college
+baseball players organize extra practice around their
+classes and team activities. The website allows users
+to schedule hitting, fielding and throwing sessions,
+enter practice dates and durations, and mark sessions
+as completed. My goal was to create a simple tool that
+would help athletes stay organized and accountable.
+</p>
+
+<p>
+I later redesigned the website by adding a demonstration
+login page, practice filters and a dashboard that displays
+total, completed and remaining practices. The login is
+only a demonstration and does not provide real account
+security. These improvements made the website more
+organized and easier to navigate. I also tested invalid
+inputs, keyboard navigation and the mobile layout.
+</p>
+
+<h4>AI Use</h4>
+
+<p>
+AI helped generate HTML, CSS and JavaScript, explain
+coding problems and suggest improvements. I chose the
+features, tested the website and worked through problems
+when the code did not behave as expected.
+</p>
+
+<h4>What I Would Do Next</h4>
+
+<p>
+I would add secure user accounts, practice reminders
+and more detailed progress tracking for athletes.
+</p>
+
+</article>
+
+<article class="project">
+
+<p class="tag">AI Film Project</p>
+
+<h3>The Road to Greatness</h3>
+
+<img src="baseball-film.png"
+alt="AI-generated baseball player walking toward a baseball field at sunset">
+
+<a class="button"
+href="road-to-greatness-compressed.mp4">
+Watch Film
+</a>
+
+<video controls playsinline preload="metadata"
+poster="baseball-film.png">
+  <source src="road-to-greatness-compressed.mp4" type="video/mp4">
+  Your browser does not support video playback.
+</video>
+
+<h4>Case Study</h4>
+
+<p>
+The Road to Greatness is a short motivational film
+about a college baseball player working hard to become
+a better athlete. The main message is that success
+comes from dedication, discipline and the work people
+put in when nobody is watching. I wanted the film
+to connect with athletes and people who understand
+the importance of working toward a goal.
+</p>
+
+<p>
+I planned the story around a player arriving at a
+baseball field, practicing and eventually experiencing
+success. When my original AI video tool was unavailable,
+I adapted by using AI-generated images and combining
+them into a short film. I added motivational text and
+organized the scenes to communicate the story.
+</p>
+
+<h4>AI Use</h4>
+
+<p>
+AI helped generate visual content and develop ideas
+for the story. I chose the theme, selected the images,
+organized the scenes and edited the final video.
+The visuals are AI-generated and do not represent
+actual recorded baseball events.
+</p>
+
+<h4>What I Would Do Next</h4>
+
+<p>
+I would improve the transitions, experiment with
+AI-generated motion and create a longer version
+with a more detailed storyline.
+</p>
+
+</article>
+
+</section>
+
+<section id="about">
+
+<h2>About Me & Responsible AI Use</h2>
+
+<p>
+I am a sophomore at Alvernia University majoring in
+Sports Management and competing in collegiate baseball.
+My goal is to build a successful career in the sports
+industry while developing professional and technological
+skills. My experience working at Hartefeld National
+Golf Course has helped me improve my communication,
+networking and customer service skills. Baseball has
+also taught me leadership, teamwork and discipline.
+</p>
+
+<p>
+Throughout AI 101, I learned how artificial intelligence
+can support creativity, problem-solving and website
+development. I use AI to generate ideas, understand
+coding concepts and improve projects. I believe AI
+should support human thinking rather than replace it.
+Responsible AI use means checking information, testing
+generated code, respecting privacy and being honest
+about which parts of a project were created with AI.
+I hope to apply these skills to future opportunities
+in the sports industry.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+  <span class="skill">Leadership</span>
+  <span class="skill">Communication</span>
+  <span class="skill">Teamwork</span>
+  <span class="skill">Time Management</span>
+  <span class="skill">Problem-Solving</span>
+  <span class="skill">AI Prompting</span>
+  <span class="skill">Website Development</span>
+  <span class="skill">GitHub</span>
+  <span class="skill">Software Testing</span>
+  <span class="skill">Digital Content Creation</span>
+  <span class="skill">Networking</span>
+  <span class="skill">Discipline</span>
+</div>
+
+</section>
+
+<section id="resume">
+
+<h2>AI Experience & Resume Highlights</h2>
+
+<ul>
+  <li>Developed and published an interactive baseball browser game using AI-assisted coding and GitHub Pages.</li>
+
+  <li>Created a baseball practice planning website with scheduling, completion tracking and dashboard features.</li>
+
+  <li>Improved website usability through interface redesign, input validation and mobile testing.</li>
+
+  <li>Produced a motivational sports film using AI-generated visuals and digital video editing.</li>
+
+  <li>Used AI tools to support creative problem-solving, project planning and software development.</li>
+</ul>
+
+</section>
+
+<section id="reflection">
+
+<h2>Final Reflection</h2>
+
+<p>Final semester reflection will be added here.</p>
+
+</section>
+
+<section id="changes">
+
+<h2>Portfolio Change Log</h2>
+
+<ul>
+  <li>Added Diamond Timing as the featured project.</li>
+  <li>Added a gameplay demonstration and playable game link.</li>
+  <li>Added the Baseball Practice Planner and redesign case study.</li>
+  <li>Added The Road to Greatness AI short film.</li>
+  <li>Added project thumbnails and alternative image text.</li>
+  <li>Updated the About and Responsible AI Use statement.</li>
+  <li>Added AI-related resume highlights.</li>
+  <li>Updated the responsive website layout.</li>
+</ul>
+
+<p>Peer-review changes will be added after feedback.</p>
+
+</section>
+
+</main>
+
+<footer>
+  <p>Max Hansen | Alvernia University</p>
+  <p>AI 101 Final Portfolio | 2026</p>
+</footer>
 
 </body>
 </html>
